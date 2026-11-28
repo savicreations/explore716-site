@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f9fc">
-  <meta name="description" content="Privacy Policy for the Explore 716 Android app.">
-  <title>Privacy Policy — Explore 716</title>
+  <meta name="description" content="How Explore 716 uses location, stores progress, and handles optional accounts and cloud backup.">
+  <title>Privacy Policy | Explore 716</title>
   <link rel="icon" type="image/png" href="../assets/explore716-icon.png">
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -16,72 +16,32 @@
       <img src="../assets/explore716-icon.png" width="42" height="42" alt="">
       <span>Explore <strong>716</strong></span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="../">Home</a>
-      <a href="mailto:savicreationsny@gmail.com">Contact</a>
-    </nav>
+    <nav aria-label="Main navigation"><a href="../">Home</a><a href="../account-deletion/">Account deletion</a></nav>
   </header>
-
   <main id="main" class="policy wrap">
     <p class="eyebrow">EXPLORE 716</p>
     <h1>Privacy Policy</h1>
-    <p class="policy-meta">Last updated: November 5, 2026</p>
-    <p class="policy-intro">Explore 716 is an Android app for recording outings and exploring Buffalo and its surrounding communities. This policy describes how the app uses location, what it saves, and the outside services involved. Questions can be sent to <a href="mailto:savicreationsny@gmail.com">savicreationsny@gmail.com</a>.</p>
-
-    <div class="policy-note"><strong>In brief:</strong> Explore 716 works without an account or internet connection. Routes and progress remain in the app's local database. Some builds offer sign-in while cloud backup remains off. Signing in alone does not upload exploration progress. If cloud backup is available in your build and you choose to enable it, selected progress records are stored in Firebase so you can restore them on another phone. Detailed raw GPS routes are not included in Explore 716 cloud backup.</div>
-
-    <section aria-labelledby="location">
-      <h2 id="location">Location and Explore sessions</h2>
-      <p>With your permission, the app uses precise or approximate device location to show your position, offer nearby destinations, find a starting point for an Area Drive, and record an Explore session. An Explore session begins only when you select Start Explore and ends when you select Stop. During an active session, location can continue to be processed while the screen is off or the app is in the background; Android displays a persistent tracking notification.</p>
-      <p>Accepted location points form your saved route. The app uses those points on the device to update exploration-area progress and validate nearby Discoveries. It also keeps session times, route segments, completion records, and drive history. Location accuracy and system behavior can affect what is recorded.</p>
+    <p class="policy-intro">Explore 716 works without an account. Here’s what stays on your phone and what goes online.</p>
+    <section>
+      <h2>Location and local storage</h2>
+      <p>With your permission, we use location to show your position, suggest places, and record Explore sessions. Tracking can continue in the background during an active session. Android shows a notification. Your phone stores your GPS points, routes, drive history, and progress.</p>
     </section>
-
-    <section aria-labelledby="storage">
-      <h2 id="storage">Local storage and optional cloud backup</h2>
-      <p>Explore 716 stores routes, sessions, exploration-area progress, Discovery status, and related processing state in SQLite on your device. Maps and routing reference data are packaged with the app. You can use Explore, Destinations, Area Drives, and all progress views without signing in.</p>
-      <p>If you sign in or create an account, Firebase Authentication processes your account email address or Google sign-in identity and an account identifier. Sign-in alone does not upload exploration progress. Only when cloud backup is available and enabled does Cloud Firestore store completed exploration zones, Discovery completion and removal states, and stopped-drive summaries such as dates, duration, distance, and discoveries found. These records can reveal places you visited. The app retains a local queue of changes while offline and sends them after connectivity returns. Detailed raw GPS points, route geometry, and field diagnostics are not sent to Explore 716 cloud backup.</p>
-      <p>Field-diagnostics builds may keep a small rolling history of tracking and recovery events on the device. The app does not automatically upload those events to us. The normal app does not include an advertising or app-analytics integration.</p>
+    <section>
+      <h2>Account and backup</h2>
+      <p>Firebase handles your email or Google sign-in and account ID. Connecting an account in the current app automatically backs up eligible progress when available. Compatible progress can restore when you sign in. Older builds may work differently.</p>
+      <p>Backup stores area and Discovery IDs, when and how you earned them, and compatible records from earlier maps. This can show places you visited. Explore 716 does not back up GPS points, routes, or drive history. Signing out stops new backups.</p>
     </section>
-
-    <section aria-labelledby="third-parties">
-      <h2 id="third-parties">Google Maps and other services</h2>
-      <p>The in-app map uses the Google Maps SDK. Google says this SDK automatically receives request and device metadata, an IP address, a Maps SDK-specific pseudonymous identifier, and SDK crash metrics or stack traces. Depending on use of the map camera, it may also receive map interactions such as pans and zooms. Google uses this information to operate and improve its services. The app does not deliberately upload its saved route database or Discovery records to Google Maps.</p>
-      <p>If you choose <em>Open in Google Maps</em> for an Area Drive, the app passes the route's destination and optional waypoints, and when appropriate your current starting coordinate, to the Google Maps app or website. Google Maps then handles navigation under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. See Google's <a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Maps SDK data disclosure</a> for its current SDK practices.</p>
-      <p>Android's optional device backup can include app data, including a local database, in a backup associated with your Google account. Backup and restore are controlled by Android and your device settings, not by an Explore 716 account. See <a href="https://support.google.com/android/answer/12461238">Google's Android backup information</a>.</p>
+    <section>
+      <h2>Online services</h2>
+      <p>Google Maps can receive device, network, and map activity data. If you open directions in Google Maps, we send the destination and may send a starting point or stops. See <a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Maps SDK data disclosure</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+      <p><a href="https://firebase.google.com/support/privacy">Firebase</a> processes sign-in and backup data. Backups travel over encrypted connections and are protected by account access controls. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> hosts this site. We use support emails to respond. We do not sell data or run ads.</p>
     </section>
-
-    <section aria-labelledby="sharing">
-      <h2 id="sharing">Collection and sharing</h2>
-      <p>We do not sell your data or run ads. Google receives the Maps SDK information described above when the in-app map is used. If you enable cloud backup, Google Firebase processes your account and the selected progress records above on our behalf. We use those records only to back up and restore your Explore 716 progress. See the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Opening Google Maps is a separate user-initiated handoff. If you email us, your email provider and ours process that message; we use it to respond.</p>
-      <p>This website is a static site hosted by GitHub Pages. It has no analytics scripts or site tracking cookies. GitHub may process requests to serve it under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
-    </section>
-
-    <section aria-labelledby="security">
-      <h2 id="security">Security and encryption</h2>
-      <p>SQLite data is kept in Android app storage and is not separately encrypted by Explore 716. Device protections and Android backup encryption depend on your settings. Firebase transfers backup data over encrypted connections and controls access with account-specific Firestore rules. We do not claim end-to-end encryption of the backup. This website uses HTTPS. Google states that Google Maps Platform supports encryption in transit.</p>
-    </section>
-
-    <section aria-labelledby="retention">
-      <h2 id="retention">Retention, deletion, and your controls</h2>
-      <p>Stopping Explore ends that session's location tracking; it does not erase its saved route or earned progress. You can revoke location permission in Android Settings. To remove local records, clear the app's storage or uninstall it. Android device backup may separately retain eligible local data according to your Google account settings.</p>
-      <p>Signing out stops new Explore 716 cloud backup activity and keeps local progress on the phone. When cloud backup is available, Account &amp; Backup offers in-app deletion of your Firebase account and cloud progress. In a sign-in-only build, use Request account deletion help in the app or the public deletion-request page. The in-app deletion flow requires a recent sign-in, an internet connection, and time to remove and verify cloud backup records before it deletes the account. If the process is interrupted, sign in and resume it. You can request manual help in the app or on our <a href="../account-deletion/">account-deletion request page</a> if you cannot finish. We do not promise unattended deletion if the app is abandoned. Local progress remains on the phone unless you clear app data; for accounts that had cloud backup, a minimal deletion marker remains in Firestore until we remove it manually, to prevent an old device from recreating the backup.</p>
-    </section>
-
-    <section aria-labelledby="children">
-      <h2 id="children">Children's privacy</h2>
-      <p>Explore 716 is not designed for children under 13. If you believe a child has created an account, contact us to request its deletion.</p>
-    </section>
-
-    <section aria-labelledby="changes">
-      <h2 id="changes">Changes and contact</h2>
-      <p>We may update this policy if the app, its services, or its data practices change. The date at the top shows the latest update. For privacy questions, email <a href="mailto:savicreationsny@gmail.com">savicreationsny@gmail.com</a>.</p>
+    <section>
+      <h2>Your controls</h2>
+      <p>Change location permission or clear local data in Android Settings. This version excludes the exploration database from Android backup and device transfer. See <a href="../account-deletion/">Account deletion</a> to delete your cloud backup or request full account deletion.</p>
+      <p>Explore 716 is not designed for children under 13. For privacy questions, email <a href="mailto:savicreationsny@gmail.com">savicreationsny@gmail.com</a>.</p>
     </section>
   </main>
-
-  <footer class="footer wrap">
-    <a href="../">← Explore 716 home</a>
-    <a href="../account-deletion/">Account deletion</a>
-    <a href="mailto:savicreationsny@gmail.com">Contact</a>
-  </footer>
+  <footer class="footer wrap"><a href="../">Explore 716 home</a><a href="../account-deletion/">Account deletion</a></footer>
 </body>
 </html>
