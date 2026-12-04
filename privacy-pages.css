@@ -4,7 +4,7 @@
 .legal-header { display: flex; justify-content: space-between; align-items: center; min-height: 76px; gap: 12px; border-bottom: 1px solid var(--line); }
 .legal-header nav { justify-content: flex-end; text-align: right; }
 .legal-header nav a, .legal-footer a { display: inline-flex; align-items: center; min-height: 44px; }
-.legal-main { padding-block: clamp(30px, 5.5vw, 59px) clamp(32px, 6vw, 64px); }
+.legal-main { padding-block: clamp(30px, 5.5vw, 59px) clamp(22px, 4vw, 32px); }
 .legal-intro { margin-bottom: clamp(22px, 4vw, 34px); }
 .legal-intro h1 { font-size: clamp(2.05rem, 5.8vw, 3.65rem); font-weight: 800; letter-spacing: -.048em; text-wrap: balance; }
 .legal-intro p { margin: 9px 0 0; max-width: 50ch; color: var(--quiet); font-size: clamp(1rem, 2.4vw, 1.13rem); }
