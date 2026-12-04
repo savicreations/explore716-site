@@ -4,44 +4,58 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f9fc">
-  <meta name="description" content="How Explore 716 uses location, stores progress, and handles optional accounts and cloud backup.">
+  <meta name="description" content="What Explore 716 keeps on your phone, what it backs up, and how to manage your data.">
   <title>Privacy Policy | Explore 716</title>
   <link rel="icon" type="image/png" href="../assets/explore716-icon.png">
   <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../privacy-pages.css">
 </head>
-<body>
+<body class="legal-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
+  <header class="legal-header legal-width">
     <a class="brand" href="../" aria-label="Explore 716 home">
       <img src="../assets/explore716-icon.png" width="42" height="42" alt="">
       <span>Explore <strong>716</strong></span>
     </a>
-    <nav aria-label="Main navigation"><a href="../">Home</a><a href="../account-deletion/">Account deletion</a></nav>
+    <nav aria-label="Privacy and data"><a href="../account-deletion/">Account Deletion</a></nav>
   </header>
-  <main id="main" class="policy wrap">
-    <p class="eyebrow">EXPLORE 716</p>
-    <h1>Privacy Policy</h1>
-    <p class="policy-intro">Explore 716 works without an account. Here’s what stays on your phone and what goes online.</p>
-    <section>
-      <h2>Location and local storage</h2>
-      <p>With your permission, we use location to show your position, suggest places, and record Explore sessions. Tracking can continue in the background during an active session. Android shows a notification. Your phone stores your GPS points, routes, drive history, and progress.</p>
-    </section>
-    <section>
-      <h2>Account and backup</h2>
-      <p>Firebase handles your email or Google sign-in and account ID. Connecting an account in the current app automatically backs up eligible progress when available. Compatible progress can restore when you sign in. Older builds may work differently.</p>
-      <p>Backup stores area and Discovery IDs, when and how you earned them, and compatible records from earlier maps. This can show places you visited. Explore 716 does not back up GPS points, routes, or drive history. Signing out stops new backups.</p>
-    </section>
-    <section>
-      <h2>Online services</h2>
-      <p>Google Maps can receive device, network, and map activity data. If you open directions in Google Maps, we send the destination and may send a starting point or stops. See <a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Maps SDK data disclosure</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
-      <p><a href="https://firebase.google.com/support/privacy">Firebase</a> processes sign-in and backup data. Backups travel over encrypted connections and are protected by account access controls. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> hosts this site. We use support emails to respond. We do not sell data or run ads.</p>
-    </section>
-    <section>
-      <h2>Your controls</h2>
-      <p>Change location permission or clear local data in Android Settings. This version excludes the exploration database from Android backup and device transfer. See <a href="../account-deletion/">Account deletion</a> to delete your cloud backup or request full account deletion.</p>
-      <p>Explore 716 is not designed for children under 13. For privacy questions, email <a href="mailto:savicreationsny@gmail.com">savicreationsny@gmail.com</a>.</p>
+  <main id="main" class="legal-main legal-width">
+    <div class="legal-intro">
+      <h1>Privacy Policy</h1>
+      <p>You can explore without an account. Here’s what stays on your phone and what goes online.</p>
+    </div>
+
+    <div class="legal-card legal-card--split">
+      <section aria-labelledby="local-title">
+        <span class="legal-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <h2 id="local-title">On your phone</h2>
+        <p>With permission, Explore 716 uses your location to show where you are, suggest places, and record outings. Recording can continue with the screen locked during an active session. Android shows a notification.</p>
+        <p>GPS points, routes, and drive history stay on your phone. The exploration database is excluded from Android backup and device transfer.</p>
+      </section>
+      <section aria-labelledby="backup-title">
+        <span class="legal-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h11a4 4 0 0 0 .6-8A6 6 0 0 0 7 8a5 5 0 0 0 0 10Z"/><path d="m10 13 2 2 4-4"/></svg></span>
+        <h2 id="backup-title">In your backup</h2>
+        <p>If you sign in, eligible progress backs up automatically when available and can restore on another phone. Older versions may work differently.</p>
+        <p>Backup contains explored areas and Discoveries, when and how you earned them, and compatible progress from earlier maps. It can reveal places you visited. Signing out stops new backups.</p>
+      </section>
+    </div>
+
+    <div class="legal-card legal-details">
+      <details>
+        <summary>Services we use</summary>
+        <div class="legal-detail-body">
+          <p><a href="https://firebase.google.com/support/privacy">Firebase</a> handles sign-in (email or Google), your account ID, and cloud backup. Backups are encrypted in transit and protected by account access controls.</p>
+          <p><a href="https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure">Google Maps</a> may receive device, network, and map activity data. Opening directions sends the destination and may include a starting point or stops. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+          <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> hosts this site. We use support emails to respond. We don’t sell data or run ads. The app isn’t designed for children under 13.</p>
+        </div>
+      </details>
+    </div>
+
+    <section class="legal-next" aria-labelledby="controls-title">
+      <h2 id="controls-title">Your controls</h2>
+      <p>Change location permissions or clear local data in Android Settings. For cloud data or your account, visit <a href="../account-deletion/">Account Deletion</a>.</p>
     </section>
   </main>
-  <footer class="footer wrap"><a href="../">Explore 716 home</a><a href="../account-deletion/">Account deletion</a></footer>
+  <footer class="legal-footer legal-width">Savi Creations <span aria-hidden="true">·</span> <a href="mailto:savicreationsny@gmail.com">Contact support</a></footer>
 </body>
 </html>
