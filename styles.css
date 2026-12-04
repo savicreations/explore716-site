@@ -109,3 +109,6 @@ p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.copyright-footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 16px 24px; text-align: center; font-size: .875rem; }
+.copyright-footer a { display: inline-flex; align-items: center; min-height: 44px; }

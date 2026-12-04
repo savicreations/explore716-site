@@ -19,6 +19,7 @@
 .legal-icon svg { width: 20px; height: 20px; }
 .legal-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; max-width: 100%; text-align: center; margin-top: 15px; padding: 10px 17px; border-radius: 12px; background: var(--danger); color: #fff; font-weight: 720; text-decoration: none; }
 .legal-button:hover { background: var(--danger-hover); color: #fff; }
+.legal-request > p:first-child { margin-top: 0; }
 .legal-card p.legal-small { font-size: .9rem; margin-top: 12px; }
 .legal-address { overflow-wrap: anywhere; }
 .legal-details details + details { border-top: 1px solid var(--line); }
@@ -30,7 +31,6 @@
 .legal-detail-body p:first-child { margin-top: 0; }
 .legal-details summary:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: -5px; border-radius: 12px; }
 .legal-next { padding: 18px 0 0; }
-.legal-footer { border-top: 1px solid var(--line); color: var(--quiet); display: flex; align-items: center; flex-wrap: wrap; gap: 0 9px; font-size: .875rem; padding-block: 5px 17px; }
 @media (max-width: 550px) {
   .legal-header { min-height: 63px; }
   .legal-card--split { grid-template-columns: 1fr; }
